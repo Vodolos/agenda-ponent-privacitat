@@ -76,7 +76,7 @@
 <div class="wrap">
   <header>
     <h1>Política de privacitat · Política de privacidad</h1>
-    <div class="version">Agenda Ponent · Versió 6 · 16-12-2026</div>
+    <div class="version">Agenda Ponent · Versió 7 · 16-12-2026</div>
     <div class="lang-toggle" hidden>
       <button type="button" id="btn-ca" class="active" onclick="showLang('ca')">Català</button>
       <button type="button" id="btn-es" onclick="showLang('es')">Castellano</button>
@@ -95,7 +95,7 @@
     <h2>Quines dades tractem i per a què</h2>
 
     <h3>Compte (opcional)</h3>
-    <p>Només cal per desar preferits i per publicar activitats. S'entra amb el compte de Google del mòbil, així que no guardem cap contrasenya. Del teu compte desem únicament un <strong>identificador intern</strong> i la teva <strong>adreça de correu</strong>. En iniciar sessió, Google també ens envia el teu nom i la foto del compte: <strong>s'esborren en el moment d'arribar</strong> i no es desen enlloc. Google sap que has entrat a aquesta aplicació.</p>
+    <p>Només cal per desar preferits i per publicar activitats. S'entra amb el compte de Google o, a la versió web, amb un codi que t'enviem al correu des del Gmail de l'agenda. En cap dels dos casos no hi ha contrasenya. Per comprovar que qui demana un codi no és un robot fem servir <strong>Cloudflare Turnstile</strong>, que només es carrega en aquesta pantalla i rep dades tècniques com la teva adreça IP i les del navegador. Del teu compte desem únicament un <strong>identificador intern</strong> i la teva <strong>adreça de correu</strong>. Si entres amb Google, Google també ens envia el teu nom i la foto del compte: <strong>s'esborren en el moment d'arribar</strong> i no es desen enlloc. En aquest cas, Google sap que has entrat a aquesta aplicació.</p>
 
     <h3>Preferits</h3>
     <p>Si deses una activitat com a preferida, guardem quin compte l'ha desada, per poder-te-la mostrar a qualsevol mòbil on iniciïs sessió. <strong>S'esborra sola una setmana després que l'activitat s'hagi acabat</strong>, també del servidor: no volem un historial de a quines activitats has anat.</p>
@@ -146,6 +146,7 @@
     <ul>
       <li><strong>Supabase</strong>: base de dades i inici de sessió. Les dades es guarden a la Unió Europea (Irlanda). Com qualsevol servei a internet, en conserva registres tècnics (com l'adreça IP) durant un temps limitat per seguretat.</li>
       <li><strong>Google</strong>: inici de sessió amb el compte de Google, traducció del text de les activitats i, a les versions amb publicitat, AdMob i Google Play.</li>
+      <li><strong>Cloudflare</strong>: allotja la versió web i comprova que qui demana un codi per entrar no és un robot.</li>
       <li><strong>GitHub</strong>: repositori privat on arriben els avisos i les activitats publicades, sense cap correu. També s'hi executa el programa que t'escriu quan aprovem o retirem una activitat teva.</li>
     </ul>
     <p>Alguns d'aquests proveïdors poden tractar dades fora de la Unió Europea; ho fan amb les garanties que preveu el Reglament General de Protecció de Dades. Totes les connexions entre l'app i els servidors van xifrades.</p>
@@ -171,7 +172,7 @@
     <h2 id="dades-elimina">Eliminar el teu compte i les teves dades</h2>
     <div class="box">
       <p><strong>Des de l'app, al moment.</strong> Obre la pantalla del compte (la icona de dalt a la dreta del llistat) i toca <strong>Elimina el compte</strong>. Quan ho confirmes s'esborren immediatament el compte, els preferits i totes les activitats que hagis publicat. Els avisos que hagis enviat es conserven sense cap vincle amb tu.</p>
-      <p><strong>Si ja no tens l'app,</strong> escriu a <a href="mailto:agendaponent.runny812@passinbox.com?subject=Eliminar%20compte">agendaponent.runny812@passinbox.com</a> des del correu del compte de Google amb què vas entrar, amb l'assumpte "Eliminar compte". Ho farem en un termini màxim d'un mes i t'ho confirmarem.</p>
+      <p><strong>Si ja no tens l'app,</strong> escriu a <a href="mailto:agendaponent.runny812@passinbox.com?subject=Eliminar%20compte">agendaponent.runny812@passinbox.com</a> des del correu amb què entres, amb l'assumpte "Eliminar compte". Ho farem en un termini màxim d'un mes i t'ho confirmarem.</p>
       <p>Les dades desades al mòbil s'esborren desinstal·lant l'app.</p>
     </div>
 
@@ -200,7 +201,7 @@
     <h2>Qué datos tratamos y para qué</h2>
 
     <h3>Cuenta (opcional)</h3>
-    <p>Solo hace falta para guardar favoritos y publicar actividades. Se entra con la cuenta de Google del móvil, así que no guardamos ninguna contraseña. De tu cuenta guardamos únicamente un <strong>identificador interno</strong> y tu <strong>dirección de correo</strong>. Al iniciar sesión, Google también nos envía tu nombre y la foto de la cuenta: <strong>se borran en el momento de llegar</strong> y no se guardan en ningún sitio. Google sabe que has entrado en esta aplicación.</p>
+    <p>Solo hace falta para guardar favoritos y publicar actividades. Se entra con la cuenta de Google o, en la versión web, con un código que te enviamos al correo desde el Gmail de la agenda. En ninguno de los dos casos hay contraseña. Para comprobar que quien pide un código no es un robot usamos <strong>Cloudflare Turnstile</strong>, que solo se carga en esa pantalla y recibe datos técnicos como tu dirección IP y los del navegador. De tu cuenta guardamos únicamente un <strong>identificador interno</strong> y tu <strong>dirección de correo</strong>. Si entras con Google, Google también nos envía tu nombre y la foto de la cuenta: <strong>se borran en el momento de llegar</strong> y no se guardan en ningún sitio. En ese caso, Google sabe que has entrado en esta aplicación.</p>
 
     <h3>Favoritos</h3>
     <p>Si guardas una actividad como favorita, guardamos qué cuenta la ha guardado, para poder mostrártela en cualquier móvil donde inicies sesión. <strong>Se borra sola una semana después de que la actividad haya terminado</strong>, también del servidor: no queremos un historial de a qué actividades has ido.</p>
@@ -251,6 +252,7 @@
     <ul>
       <li><strong>Supabase</strong>: base de datos e inicio de sesión. Los datos se guardan en la Unión Europea (Irlanda). Como cualquier servicio en internet, conserva registros técnicos (como la dirección IP) durante un tiempo limitado por seguridad.</li>
       <li><strong>Google</strong>: inicio de sesión con la cuenta de Google, traducción del texto de las actividades y, en las versiones con publicidad, AdMob y Google Play.</li>
+      <li><strong>Cloudflare</strong>: aloja la versión web y comprueba que quien pide un código para entrar no es un robot.</li>
       <li><strong>GitHub</strong>: repositorio privado al que llegan los avisos y las actividades publicadas, sin ningún correo. También se ejecuta ahí el programa que te escribe cuando aprobamos o retiramos una actividad tuya.</li>
     </ul>
     <p>Algunos de estos proveedores pueden tratar datos fuera de la Unión Europea; lo hacen con las garantías que prevé el Reglamento General de Protección de Datos. Todas las conexiones entre la app y los servidores van cifradas.</p>
@@ -276,7 +278,7 @@
     <h2 id="eliminar-cuenta">Eliminar tu cuenta y tus datos</h2>
     <div class="box">
       <p><strong>Desde la app, al momento.</strong> Abre la pantalla de la cuenta (el icono de arriba a la derecha del listado) y toca <strong>Eliminar la cuenta</strong>. Al confirmarlo se borran inmediatamente la cuenta, los favoritos y todas las actividades que hayas publicado. Los avisos que hayas enviado se conservan sin ningún vínculo contigo.</p>
-      <p><strong>Si ya no tienes la app,</strong> escribe a <a href="mailto:agendaponent.runny812@passinbox.com?subject=Eliminar%20cuenta">agendaponent.runny812@passinbox.com</a> desde el correo de la cuenta de Google con la que entraste, con el asunto "Eliminar cuenta". Lo haremos en un plazo máximo de un mes y te lo confirmaremos.</p>
+      <p><strong>Si ya no tienes la app,</strong> escribe a <a href="mailto:agendaponent.runny812@passinbox.com?subject=Eliminar%20cuenta">agendaponent.runny812@passinbox.com</a> desde el correo con el que entras, con el asunto "Eliminar cuenta". Lo haremos en un plazo máximo de un mes y te lo confirmaremos.</p>
       <p>Los datos guardados en el móvil se borran desinstalando la app.</p>
     </div>
 
